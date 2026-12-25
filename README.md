@@ -19,7 +19,7 @@ Chiclayo, Lambayeque, Perú
 ## Formación
 
 **Ingeniería de Software con Inteligencia Artificial** — SENATI
-*4.º semestre (concluido)*
+*4.º de 6 semestres (completado)*
 
 ---
 
