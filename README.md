@@ -12,7 +12,7 @@
 </p>
 
 Chiclayo, Lambayeque, Perú
-[LinkedIn](https://www.linkedin.com/in/william-jheremy-huertas-cabanillas-53b56135b) · [Portafolio](https://sparkline-brightpoint.netlify.app/#top) *(en ajustes y mejora continua)*
+[LinkedIn](https://www.linkedin.com/in/william-jheremy-huertas-cabanillas-53b56135b) · [Portafolio](https://sparkline-brightpoint.netlify.app/) *(Siempre en producción)*
 
 ---
 
