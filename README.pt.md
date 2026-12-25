@@ -12,14 +12,14 @@
 </p>
 
 Chiclayo, Lambayeque, Peru
-[LinkedIn](https://www.linkedin.com/in/william-jheremy-huertas-cabanillas-53b56135b) · [Portfólio](https://sparkline-brightpoint.netlify.app/#top) *(em ajustes e melhoria contínua)*
+[LinkedIn](https://www.linkedin.com/in/william-jheremy-huertas-cabanillas-53b56135b) · [Portfólio](https://sparkline-brightpoint.netlify.app/) *(sempre em produção)*
 
 ---
 
 ## Formação
 
 **Engenharia de Software com Inteligência Artificial** — SENATI
-*4.º semestre (em andamento)*
+*4.º de 6 semestres (concluído)*
 
 ---
 
